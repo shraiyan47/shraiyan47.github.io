@@ -18,9 +18,23 @@ export const portfolioData = {
     databases: ["MongoDB", "PostgreSQL", "MySQL"],
     state_management: ["Redux", "Zustand"],
     architecture_and_tools: ["RESTful APIs", "MERN Stack", "MVC", "Git", "Agile/Scrum"],
-    other: ["Image Optimization", "Performance Tuning", "Machine Learning Basics", "Face Detection"],
+    other: ["Image Optimization", "Performance Tuning", "Machine Learning Basics", "Face Detection", "Counselling", "Admission Process","Office Documentations"],
   },
   experience: [
+    {
+      role: "Admission Officer (Admissions & Administration)",
+      company: "Wheaton International School, Dhanmondi, Dhaka",
+      dates: "Septe 2026 - Ongoing",
+      description:
+        "Handle student admissions, enquiries, applications, and enrollment processes. Counsel students and parents regarding admission requirements, programs, and fees. Manage student records, documentation, and daily admission office operations. Coordinate with parents, teachers, and management for smooth admission processes. Support communication, follow-ups, and promotional activities for student admissions. ",
+    },
+    {
+      role: "Application Officer (Admissions & Operations)",
+      company: "Mamun’s Academy, Lalmatia, Dhaka (Bangladesh)",
+      dates: "March 2026 - August 2026",
+      description:
+        "Supported office operations and internal web systems, including website QA, process automation, and research to benchmark new requirements; provided student counselling for UK and European destinations. Managed end-to-end applications covering SOP/CV preparation, offers, visa documentation, and pre-departure guidance to ensure smooth student onboarding.",
+    },
     {
       role: "Software Engineer, (IT Department & Consultancy)",
       company: "IMS Services, Dhaka",
@@ -52,7 +66,7 @@ export const portfolioData = {
     {
       role: "Remote Software Engineer",
       company: "USA Clients",
-      dates: "Ongoing",
+      dates: "August 2022 – May 2023",
       description:
         "Developed donation platforms, campaign management systems, and school assessment portals using React.js and Next.js. Communicated directly with international stakeholders.",
     },
