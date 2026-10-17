@@ -10,7 +10,7 @@ export const portfolioData = {
     linkedin: "https://linkedin.com/in/shahadat-hossain47/",
     github: "https://github.com/shraiyan47",
     summary:
-      "Software Engineer with 4+ years of experience designing, developing, and maintaining web applications using modern JavaScript frameworks and full-stack technologies. Strong expertise in React.js, Next.js, Node.js, Express.js, and PHP. Proven ability to work with international clients, remote teams, and cross-functional stakeholders. Experienced in performance optimization, REST API integration, database design, and scalable application architecture.",
+      "Software Engineer with 5+ years of experience developing scalable web applications, SaaS platforms, ERP systems, recruitment portals, and online assessment engines. Proficient in React.js, Next.js, Node.js, Express.js, PHP, and database management with MongoDB, PostgreSQL, and MySQL. Experienced in REST API development, system architecture, performance optimization, and technical documentation. Proven ability to deliver maintainable software solutions through requirement analysis, cross-functional collaboration, and end-to-end application development.",
   },
   skills: {
     frontend: ["React.js", "Next.js", "HTML5", "CSS3", "Bootstrap", "Tailwind CSS", "JavaScript (ES6+)"],
@@ -22,21 +22,14 @@ export const portfolioData = {
   },
   experience: [
     {
-      role: "Admission Officer (Admissions & Administration)",
+      role: "Software Programmer (IT Department)",
       company: "Wheaton International School, Dhanmondi, Dhaka",
-      dates: "Septe 2026 - Ongoing",
+      dates: "March 2026 – Continue",
       description:
-        "Handle student admissions, enquiries, applications, and enrollment processes. Counsel students and parents regarding admission requirements, programs, and fees. Manage student records, documentation, and daily admission office operations. Coordinate with parents, teachers, and management for smooth admission processes. Support communication, follow-ups, and promotional activities for student admissions. ",
+        "Developed School ERP modules using Next.js, contributing approximately 60% to frontend development and 40% to Express.js backend tasks in assigned modules. Designed RESTful APIs, supported system architecture design, and prepared technical documentation, including SRS, flowcharts, and activity diagrams, using Next.js, Django, Node.js, and Express.js. ",
     },
     {
-      role: "Application Officer (Admissions & Operations)",
-      company: "Mamun’s Academy, Lalmatia, Dhaka (Bangladesh)",
-      dates: "March 2026 - August 2026",
-      description:
-        "Supported office operations and internal web systems, including website QA, process automation, and research to benchmark new requirements; provided student counselling for UK and European destinations. Managed end-to-end applications covering SOP/CV preparation, offers, visa documentation, and pre-departure guidance to ensure smooth student onboarding.",
-    },
-    {
-      role: "Software Engineer, (IT Department & Consultancy)",
+      role: "Software Engineer, (IT Department)",
       company: "IMS Services, Dhaka",
       dates: "February 2025 — March 2026",
       description:
