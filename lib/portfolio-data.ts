@@ -24,7 +24,7 @@ export const portfolioData = {
     {
       role: "Software Programmer (IT Department)",
       company: "Wheaton International School, Dhanmondi, Dhaka",
-      dates: "March 2026 – Continue",
+      dates: "March 2026 – October 2026",
       description:
         "Developed School ERP modules using Next.js, contributing approximately 60% to frontend development and 40% to Express.js backend tasks in assigned modules. Designed RESTful APIs, supported system architecture design, and prepared technical documentation, including SRS, flowcharts, and activity diagrams, using Next.js, Django, Node.js, and Express.js. ",
     },
